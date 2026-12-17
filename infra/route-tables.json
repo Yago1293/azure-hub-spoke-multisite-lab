@@ -1,0 +1,290 @@
+[
+  {
+    "disableBgpRoutePropagation": false,
+    "etag": "W/\"132b9f47-9111-48ef-a83d-b133372aa7e0\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-hq-core",
+    "location": "brazilsouth",
+    "name": "rt-hq-core",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-multisite-lab",
+    "resourceGuid": "a25cbd60-6b97-449a-b677-a612ff013385",
+    "routes": [
+      {
+        "addressPrefix": "0.0.0.0/0",
+        "etag": "W/\"132b9f47-9111-48ef-a83d-b133372aa7e0\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-hq-core/routes/route-default-to-nva",
+        "name": "route-default-to-nva",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.17.0.0/16",
+        "etag": "W/\"132b9f47-9111-48ef-a83d-b133372aa7e0\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-hq-core/routes/route-to-sitea",
+        "name": "route-to-sitea",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.20.0.0/16",
+        "etag": "W/\"132b9f47-9111-48ef-a83d-b133372aa7e0\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-hq-core/routes/route-to-siteb",
+        "name": "route-to-siteb",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "192.168.0.0/16",
+        "etag": "W/\"132b9f47-9111-48ef-a83d-b133372aa7e0\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-hq-core/routes/route-to-sitec",
+        "name": "route-to-sitec",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-hub-hq/subnets/snet-hq-core",
+        "resourceGroup": "rg-multisite-lab"
+      }
+    ],
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "etag": "W/\"4f7ab173-6ab5-4e3f-a25c-9406ec8bdb52\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitea",
+    "location": "brazilsouth",
+    "name": "rt-sitea",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-multisite-lab",
+    "resourceGuid": "179067b5-99a2-46d6-8840-97f5af03fee9",
+    "routes": [
+      {
+        "addressPrefix": "0.0.0.0/0",
+        "etag": "W/\"4f7ab173-6ab5-4e3f-a25c-9406ec8bdb52\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitea/routes/route-default-to-nva",
+        "name": "route-default-to-nva",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.10.10.0/24",
+        "etag": "W/\"4f7ab173-6ab5-4e3f-a25c-9406ec8bdb52\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitea/routes/route-to-hqcore",
+        "name": "route-to-hqcore",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.20.0.0/16",
+        "etag": "W/\"4f7ab173-6ab5-4e3f-a25c-9406ec8bdb52\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitea/routes/route-to-siteb",
+        "name": "route-to-siteb",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "192.168.0.0/16",
+        "etag": "W/\"4f7ab173-6ab5-4e3f-a25c-9406ec8bdb52\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitea/routes/route-to-sitec",
+        "name": "route-to-sitec",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitea/subnets/snet-vlan100",
+        "resourceGroup": "rg-multisite-lab"
+      },
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitea/subnets/snet-vlan200",
+        "resourceGroup": "rg-multisite-lab"
+      },
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitea/subnets/snet-vlan300",
+        "resourceGroup": "rg-multisite-lab"
+      },
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitea/subnets/snet-vlan400",
+        "resourceGroup": "rg-multisite-lab"
+      }
+    ],
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "etag": "W/\"741cfc7b-0cac-40d2-81e3-51cc6d9839ae\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-siteb",
+    "location": "brazilsouth",
+    "name": "rt-siteb",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-multisite-lab",
+    "resourceGuid": "fd20a985-fc3f-473f-b744-824cbf4d3103",
+    "routes": [
+      {
+        "addressPrefix": "0.0.0.0/0",
+        "etag": "W/\"741cfc7b-0cac-40d2-81e3-51cc6d9839ae\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-siteb/routes/route-default-to-nva",
+        "name": "route-default-to-nva",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.10.10.0/24",
+        "etag": "W/\"741cfc7b-0cac-40d2-81e3-51cc6d9839ae\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-siteb/routes/route-to-hqcore",
+        "name": "route-to-hqcore",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.17.0.0/16",
+        "etag": "W/\"741cfc7b-0cac-40d2-81e3-51cc6d9839ae\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-siteb/routes/route-to-sitea",
+        "name": "route-to-sitea",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "192.168.0.0/16",
+        "etag": "W/\"741cfc7b-0cac-40d2-81e3-51cc6d9839ae\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-siteb/routes/route-to-sitec",
+        "name": "route-to-sitec",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-siteb/subnets/snet-vendor",
+        "resourceGroup": "rg-multisite-lab"
+      }
+    ],
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "etag": "W/\"4033184d-6a56-4d92-84e5-59cb4d3bf02c\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitec",
+    "location": "brazilsouth",
+    "name": "rt-sitec",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-multisite-lab",
+    "resourceGuid": "0713f482-1b9b-4469-889a-597a07a03110",
+    "routes": [
+      {
+        "addressPrefix": "0.0.0.0/0",
+        "etag": "W/\"4033184d-6a56-4d92-84e5-59cb4d3bf02c\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitec/routes/route-default-to-nva",
+        "name": "route-default-to-nva",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.10.10.0/24",
+        "etag": "W/\"4033184d-6a56-4d92-84e5-59cb4d3bf02c\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitec/routes/route-to-hqcore",
+        "name": "route-to-hqcore",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.17.0.0/16",
+        "etag": "W/\"4033184d-6a56-4d92-84e5-59cb4d3bf02c\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitec/routes/route-to-sitea",
+        "name": "route-to-sitea",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "10.20.0.0/16",
+        "etag": "W/\"4033184d-6a56-4d92-84e5-59cb4d3bf02c\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/routeTables/rt-sitec/routes/route-to-siteb",
+        "name": "route-to-siteb",
+        "nextHopIpAddress": "10.10.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-multisite-lab",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitec/subnets/snet-vlan20",
+        "resourceGroup": "rg-multisite-lab"
+      },
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitec/subnets/snet-vlan30",
+        "resourceGroup": "rg-multisite-lab"
+      },
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-multisite-lab/providers/Microsoft.Network/virtualNetworks/vnet-spoke-sitec/subnets/snet-vlan40",
+        "resourceGroup": "rg-multisite-lab"
+      }
+    ],
+    "type": "Microsoft.Network/routeTables"
+  }
+]
